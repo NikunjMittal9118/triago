@@ -1,0 +1,10 @@
+# Python venv
+backend/.venv/
+# env files
+backend/.env
+# SQLite DB
+backend/dev.db
+# VS Code
+.vscode/
+# Node
+frontend/node_modules/
